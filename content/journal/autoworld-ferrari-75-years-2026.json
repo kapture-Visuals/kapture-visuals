@@ -1,5 +1,5 @@
 {
-  "title": "75 Years of Ferrari — A Love Story",
+  "title": "75 Years of Ferrari : \"A Love Story\"",
   "slug": "autoworld-ferrari-75-years-2026",
   "event": "autoworld-ferrari-75-years",
   "eventStartDate": "2026-12-18",
@@ -7,9 +7,8 @@
   "city": "Brussels",
   "country": "Belgium",
   "coverImage": "/images/journal/autoworld-ferrari-75-years-2026/cover.jpg",
-  "excerpt": "",
-  "contributors": [],
   "status": "draft",
+  "publishedAt": "2026-12-01",
   "featured": false,
-  "sections": []
+  "contributors": []
 }
