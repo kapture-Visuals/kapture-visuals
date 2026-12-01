@@ -7,9 +7,27 @@
   "city": "Brussels",
   "country": "Belgium",
   "coverImage": "/images/journal/interclassics-brussels-2026/cover.jpg",
-  "excerpt": "",
-  "contributors": [],
-  "status": "draft",
-  "featured": false,
-  "sections": []
+  "excerpt": "Somewhere between a motor show, a collector’s market and an automotive museum, without ever feeling quite like any one of them.",
+  "status": "published",
+  "publishedAt": "2026-12-01",
+  "featured": true,
+  "sections": [
+    {
+      "heading": "A Different Kind of Motor Show",
+      "text": "Our visit to InterClassics Brussels happened almost by accident.\n\nA last-minute decision brought us to Brussels Expo on Sunday 22 November with Loz Shoot and Shoot by Kyks, for the final day of the event’s eleventh edition.\n\nThe scale became obvious almost immediately.\n\nMore than 40,000 square metres of Brussels Expo were dedicated to classics, youngtimers, supercars, specialist dealers, clubs and businesses, with the 2026 edition built around the theme Rally Legends.\n\nBut what struck us was not simply the number of cars.\n\nInterClassics felt strangely familiar, almost like the Brussels Motor Show, while operating in an entirely different world.\n\nInsurance companies, collectors, specialist dealers, event organisers, museums, restoration businesses and owners all shared the same halls. Cars were available for sale and dedicated private-sales and auction activity remained part of the show, yet the commercial side rarely dominated the experience in the way it does at a conventional new-car salon.\n\nYou were there to discover cars first.\n\nEverything else seemed to form around them."
+    },
+    {
+      "heading": "History, With a Few Modern Intruders",
+      "text": "The 2026 theme gave rallying a significant presence.\n\nThe dedicated Rally Legends selection brought together machinery ranging from cars such as the Lancia 037 and Fiat 131 Abarth to Subaru Imprezas and more recent WRC cars, connecting several generations of a discipline that has always occupied a particularly important place in Belgian automotive culture.\n\nNot every hall captured our attention equally, however.\n\nWith such a large exhibition, we naturally gravitated towards two or three areas where the combination of modern performance cars, unusual specifications and historic machinery felt most relevant to us.\n\nThat was where InterClassics became particularly interesting.\n\nAmong hundreds of classics, a Mercedes-AMG ONE suddenly appeared.\n\nDisplayed by Vander Haeghen, the AMG ONE looked almost misplaced among cars several decades older, which was exactly why it worked. More than 1,000 horsepower, hybrid technology and a Formula 1-derived 1.6-litre V6 placed one of the most technically ambitious modern road cars within a show largely associated with collecting the past.\n\nIt was the car we remembered most.\n\nNot because it represented InterClassics as a whole, but because its presence showed how wide the definition of a collectible car has become."
+    },
+    {
+      "heading": "Tomorrow’s Collectibles, Today",
+      "text": "The AMG ONE was not alone.\n\nA Ferrari SF90 XX Spider, modern Porsche GT cars and one of the first Ferrari 296 Speciales we had encountered gave parts of the show a much more contemporary edge. Gallery Aaldering’s display, for example, placed an SF90 XX Spider alongside machinery such as a Lamborghini Miura and Mercedes-Benz 300 SL, decades of automotive desirability condensed onto one stand.\n\nThe purple 296 Speciale was perhaps the best example of how quickly that boundary is moving.\n\nIt was brand new enough to still feel unfamiliar, yet already surrounded by the same collectors, specialists and conversations that define an event built around cars worth preserving. One documented 296 Speciale was photographed at InterClassics Brussels that Sunday, underlining just how quickly Ferrari’s latest special-series model had entered the collector-show environment.\n\nShoot by Kyks even had the opportunity to speak with its owner, an unexpectedly relaxed interaction around a car that, from a distance, could easily have felt untouchable.\n\nThat contrast happened repeatedly.\n\nGT3 RS.\n\nGT4 RS.\n\nModern Ferraris.\n\nThen, a few metres away, something several decades older with an entirely different story.\n\nInterClassics did not separate the automotive past from the present as sharply as its name might suggest.\n\nIt allowed them to occupy the same space."
+    },
+    {
+      "heading": "Premium Without Becoming a Showroom",
+      "text": "That balance is probably what defined the afternoon for us.\n\nAutoworld used the event to preview its upcoming 75 Years of Ferrari in Belgium – A Love Story exhibition with two Ferraris on its Hall 6 stand. Elsewhere, specialist dealers arrived with entire collections, while awards recognised cars ranging from a 1938 Fiat 1500 6C to a Carrera GT and the overall Best of Show-winning 1973 Ferrari Daytona Spyder.\n\nThere was business happening everywhere.\n\nCars changed hands.\n\nDealers met clients.\n\nInsurers, auction specialists and event organisers all had a reason to be there.\n\nYet the fair never felt reduced to a sales floor.\n\nThat is where the comparison with a traditional motor show works best.\n\nThe layout, crowds and scale can feel familiar, but nobody is trying to convince you that next year’s family SUV has a better infotainment screen.\n\nInstead, the halls are filled with cars people already care about.\n\nSome because of their history.\n\nSome because of their rarity.\n\nSome because they may become historically important themselves.\n\nInterClassics Brussels felt like a motor show after the commercial urgency had been stripped away,  leaving the collecting, the stories and the cars behind."
+    }
+  ],
+  "contributors": []
 }
