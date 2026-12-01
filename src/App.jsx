@@ -119,6 +119,8 @@ const logos = [
   "/logos/logo-autoworld.png",
   "/logos/logo-Zoute Grand Prix.png",
   "/logos/logo-eurocrew.png",
+  "/logos/logo-interclassics.png",
+  "/logos/logo-essen-motor-show.png",
 ];
 
 export default function KaptureVisualsWebsite() {
